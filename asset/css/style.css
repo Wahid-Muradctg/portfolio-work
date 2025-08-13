@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Epilogue:ital,wght@0,100..900;1,100..900&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+:root {
+	--black: #2d2d2d;
+	--white: #fff;
+	--green: #009379;
+	--red: #ff6250;
+	--pink: #f3afa8;
+	--grey: #f3f3f3;
+	--yellow: #f7d684;
+    --font-family: "Epilogue", sans-serif;
+  --second-family: "Mulish", sans-serif;
+  --third-family: "Caveat", sans-serif;
+}
+*{
+     margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: var(--font-family);
+}
+.container{
+    max-width: 1280px;
+    margin: auto;
+}
+.row{
+    display: flex;
+    flex-wrap: wrap;
+}
+.btn{
+    padding: 24px 64px;
+    background: var(--black);
+    display: inline-block;
+    text-decoration: none;
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+text-align: center;
+color: var(--white);
+}
+.heading h4{
+font-weight: 600;
+font-size: 32px;
+line-height: 131%;
+text-align: center;
+color: var(--black);
+}
+/* navbar */
+nav{
+    padding: 24px 0;
+}
+nav .logo{
+    width: 30%;
+}
+nav .logo h4{
+    font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+
+}
+nav .menu{
+width: 70%;
+text-align: right;
+}
+nav .menu a{
+    text-decoration: none;
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+margin: 0 24px;
+}
+/* selfinfo */
+#selfinfo{
+    padding: 42px 0;
+}
+#selfinfo .row{
+    align-items: center;
+}
+#selfinfo .selfinfo-txt{
+    width: 60%;
+    
+}
+#selfinfo .selfinfo-img{
+    width: 40%;
+}
+#selfinfo .selfinfo-txt h5{
+font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+#selfinfo .selfinfo-txt h1{
+    font-weight: 600;
+font-size: 68px;
+color: var(--black);
+margin: 24px 0;
+}
+#selfinfo .selfinfo-txt p{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+margin-bottom: 48px;
+}
+/* brandlogo */
+#brandlogo{
+    padding: 47px 0;
+}
+#brandlogo .row{
+    justify-content: space-between;
+    max-width: 1220px;
+}
+/* skillcard */
+#skill{
+    padding: 42px 0;
+}
+#skill .row{
+    justify-content: space-between;
+}
+#skill .skillcard{
+    padding: 64px 42px;
+    width: 394px;
+height: 429px;
+min-width: 320px;
+
+}
+#skill .skillcard img{
+    margin-left: 90px;
+}
+#skill .skillcard h4{
+    font-weight: 600;
+font-size: 27px;
+line-height: 156%;
+text-align: center;
+color: var(--black);
+}
+#skill .skillcard p{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+text-align: center;
+color: var(--black);
+}
+/* work */
+#work{
+    padding: 42px 0;
+}
+#work .row{
+    justify-content: space-between;
+    padding: 42px 0;
+}
+#work .workcard{
+    padding-bottom: 24px;
+}
+/* testimonial */
+#testimonial{
+    padding: 42px 0;
+}
+#testimonial .row{
+    justify-content: space-between;
+}
+#testimonial .heading{
+    margin-bottom: 42px;
+}
+#testimonial .testimonialcard{
+    padding: 42px;
+width: 400px;
+height: 330px;
+min-width: 320px;
+background: var(--grey);
+margin-bottom: 24px;
+}
+#testimonial .testimonialcard .cardtxt{
+    margin-bottom: 68px;
+}
+
+#testimonial .testimonialcard h5{
+    font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+#testimonial .testimonialcard .clintimg{
+    padding-right: 16px;
+}
+#testimonial .testimonialcard .clinttxt h5{
+    font-weight: 600;
+font-size: 20px;
+line-height: 150%;
+color: var(--black);
+}
+#testimonial .testimonialcard .clinttxt p{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+/* footer */
+#footer{
+    margin: 42px 0 86px 0;
+}
+#footer .heading *{
+    text-align: left;
+}
+#footer .row{
+    padding: 24px 0;
+}
+#footer .row .contact-info, 
+#footer .row .input{
+width: 50%;
+}
+#footer .row .contact-info p{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
+#footer .row .contact-info .row{
+    justify-content: space-between;
+    max-width: 300px;
+}
+#footer .row .input{
+    padding-left: 142px;
+}
+#footer .row .input input{
+    padding: 16px 24px;
+width: 520px;
+height: 59px;
+min-width: 320px;
+max-width: 520px;
+background: var(--grey);
+margin-bottom: 12px;
+}
+#footer .row .input .btn{
+   margin-top: 24px;
+}
+::placeholder{
+    font-weight: 400;
+font-size: 17px;
+line-height: 159%;
+color: var(--black);
+}
